@@ -107,6 +107,16 @@ def test_bad_datasets_are_rejected(tmp_path, rows, message):
         write(tmp_path, *rows)()
 
 
+def test_requirements_match_pyproject():
+    listed = [
+        line
+        for line in (DATASETS.parent / "requirements.txt").read_text().splitlines()
+        if line and not line.startswith("#")
+    ]
+    project = (DATASETS.parent / "pyproject.toml").read_text()
+    assert listed and all(f'"{line}"' in project for line in listed)
+
+
 def test_missing_file_is_reported():
     with pytest.raises(DatasetError, match="missing dataset file"):
         load_cases(DATASETS / "nope")

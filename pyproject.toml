@@ -31,5 +31,8 @@ testpaths = ["tests"]
 line-length = 100
 extend-exclude = ["runs"]
 
+[tool.ruff.lint.per-file-ignores]
+"dashboard/app.py" = ["E402"]  # src/ has to be on the path before the imports
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "S102", "S307"]

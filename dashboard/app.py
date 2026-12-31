@@ -2,7 +2,12 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+# Lets the app run on a host that installs requirements.txt but not this package.
+sys.path.insert(0, str(ROOT / "src"))
 
 import altair as alt
 import pandas as pd
@@ -23,7 +28,6 @@ from llm_eval.runner import (
     run_benchmark,
 )
 
-ROOT = Path(__file__).resolve().parent.parent
 RUNS, EXAMPLES, DATASETS = ROOT / "runs", ROOT / "examples", ROOT / "datasets"
 BLUE = "#257de0"
 RAMP = ["#e8f1fc", "#257de0"]
@@ -225,9 +229,9 @@ def new_run() -> None:
     try:
         installed = [m.name for m in client.models()]
     except OllamaError:
-        st.info("Ollama is not running on this machine, so new benchmarks cannot be started "
-                "here. Install it from ollama.com, pull a model, then reload this page. Saved "
-                "runs work without it.")
+        st.info("Ollama is not running here, so this dashboard only shows saved runs. To test "
+                "models yourself, run the dashboard on your own computer with "
+                "[Ollama](https://ollama.com/download) installed.")
         return
     if not installed:
         st.info("Ollama is running but has no models. Try `ollama pull llama3.2:1b`.")

@@ -50,8 +50,12 @@ def test_regression_is_found(two_runs):
 def test_a_half_tested_model_is_never_the_best(two_runs):
     run = load_run(two_runs[0])
     partial = [r for r in run.results if r.model == "b:1b" or r.case_id == "reason-001"]
-    failing = [r.model_copy(update={"score": r.score.model_copy(update={"passed": False})})
-               if r.model == "b:1b" else r for r in partial]
+    failing = [
+        r.model_copy(update={"score": r.score.model_copy(update={"passed": False})})
+        if r.model == "b:1b"
+        else r
+        for r in partial
+    ]
     picks = analyze(run.model_copy(update={"results": failing})).picks
     assert [p.model for p in picks] == ["b:1b"]
 

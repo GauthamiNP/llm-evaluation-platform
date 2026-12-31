@@ -54,6 +54,10 @@ streamlit run dashboard/app.py
 
 The dashboard opens with the example run in `examples/`, so it works before you install any model.
 
+## Deploy the dashboard
+
+The dashboard can be hosted for free on [Streamlit Community Cloud](https://share.streamlit.io), where it shows the runs in `examples/`. Create an app from this repository with branch `main` and main file `dashboard/app.py`. No secrets are needed. New benchmarks still have to run on a computer with Ollama. To publish one, copy its folder from `runs/` to `examples/` and push.
+
 ## Commands
 
 | Command | What it does |
