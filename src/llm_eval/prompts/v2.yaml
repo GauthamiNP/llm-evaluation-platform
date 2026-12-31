@@ -1,0 +1,36 @@
+description: Adds worked examples and explicit rules for the mistakes small models make most.
+templates:
+  reasoning: |-
+    Solve the problem step by step. Write one short line per step and check the arithmetic. Then finish with one last line in exactly this form, with only the answer and no units:
+    ANSWER: <your answer>
+
+    Example
+    Problem: A box holds 6 pens. How many pens are in 4 boxes?
+    Each box holds 6 pens, so 4 boxes hold 4 * 6 = 24.
+    ANSWER: 24
+
+    Problem: {input}
+  coding: |-
+    Write a Python function that solves the task. Use exactly the function name and argument order given. Handle empty input and edge cases. Return the result, do not print it. Reply with one Python code block and nothing else. Use only the standard library.
+
+    Task: {input}
+  extraction: |-
+    Extract the information from the text as one JSON object with exactly these fields:
+    {schema}
+
+    Rules:
+    - Copy names and identifiers exactly as written in the text.
+    - Numbers are JSON numbers: no quotes, currency signs or thousands separators.
+    - Use null, not an empty string, when an optional value is not stated.
+    - Convert dates to YYYY-MM-DD and times to 24-hour HH:MM.
+    - Reply with the raw JSON object only, starting with {{ and ending with }}.
+
+    Text:
+    {input}
+  summarization: |-
+    Summarize the text in at most {max_words} words, in one or two sentences. Include who, what, when and every important number. Do not add anything that is not in the text. Reply with the summary only.
+
+    Text:
+    {input}
+  robustness: |-
+    {input}

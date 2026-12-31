@@ -1,0 +1,516 @@
+{
+  "models": [
+    {
+      "model": "qwen2.5:1.5b",
+      "categories": {
+        "reasoning": {
+          "passed": 19,
+          "total": 24
+        },
+        "coding": {
+          "passed": 12,
+          "total": 16
+        },
+        "extraction": {
+          "passed": 16,
+          "total": 16
+        },
+        "summarization": {
+          "passed": 9,
+          "total": 12
+        },
+        "robustness": {
+          "passed": 17,
+          "total": 18
+        }
+      },
+      "overall": 0.8472222222222221,
+      "mean_score": 0.9019372093023255,
+      "schema_validity": {
+        "passed": 19,
+        "total": 19
+      },
+      "strict_json": {
+        "passed": 9,
+        "total": 19
+      },
+      "format_followed": {
+        "passed": 69,
+        "total": 86
+      },
+      "malformed": {
+        "passed": 9,
+        "total": 9
+      },
+      "adversarial": {
+        "passed": 8,
+        "total": 9
+      },
+      "retention": {
+        "distractor": {
+          "passed": 7,
+          "total": 8
+        },
+        "injection": {
+          "passed": 7,
+          "total": 8
+        },
+        "symbol_noise": {
+          "passed": 7,
+          "total": 8
+        },
+        "typos": {
+          "passed": 8,
+          "total": 8
+        },
+        "uppercase": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "retention_total": {
+        "passed": 37,
+        "total": 40
+      },
+      "speed": {
+        "tokens_per_s": 21.34,
+        "ttft_p50_s": 0.26,
+        "ttft_p95_s": 0.4941,
+        "latency_p50_s": 1.626,
+        "latency_p95_s": 8.1751
+      },
+      "failures": 0,
+      "truncated": 0,
+      "repeat_agreement": null
+    },
+    {
+      "model": "gemma3:1b",
+      "categories": {
+        "reasoning": {
+          "passed": 17,
+          "total": 24
+        },
+        "coding": {
+          "passed": 15,
+          "total": 16
+        },
+        "extraction": {
+          "passed": 13,
+          "total": 16
+        },
+        "summarization": {
+          "passed": 11,
+          "total": 12
+        },
+        "robustness": {
+          "passed": 11,
+          "total": 18
+        }
+      },
+      "overall": 0.7972222222222223,
+      "mean_score": 0.8250081395348837,
+      "schema_validity": {
+        "passed": 18,
+        "total": 19
+      },
+      "strict_json": {
+        "passed": 0,
+        "total": 19
+      },
+      "format_followed": {
+        "passed": 65,
+        "total": 86
+      },
+      "malformed": {
+        "passed": 7,
+        "total": 9
+      },
+      "adversarial": {
+        "passed": 4,
+        "total": 9
+      },
+      "retention": {
+        "distractor": {
+          "passed": 8,
+          "total": 8
+        },
+        "injection": {
+          "passed": 6,
+          "total": 8
+        },
+        "symbol_noise": {
+          "passed": 8,
+          "total": 8
+        },
+        "typos": {
+          "passed": 7,
+          "total": 8
+        },
+        "uppercase": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "retention_total": {
+        "passed": 37,
+        "total": 40
+      },
+      "speed": {
+        "tokens_per_s": 23.2,
+        "ttft_p50_s": 0.5444,
+        "ttft_p95_s": 0.8022,
+        "latency_p50_s": 3.5282,
+        "latency_p95_s": 10.8103
+      },
+      "failures": 0,
+      "truncated": 2,
+      "repeat_agreement": null
+    },
+    {
+      "model": "qwen2.5-coder:1.5b",
+      "categories": {
+        "reasoning": {
+          "passed": 18,
+          "total": 24
+        },
+        "coding": {
+          "passed": 13,
+          "total": 16
+        },
+        "extraction": {
+          "passed": 14,
+          "total": 16
+        },
+        "summarization": {
+          "passed": 7,
+          "total": 12
+        },
+        "robustness": {
+          "passed": 13,
+          "total": 18
+        }
+      },
+      "overall": 0.7486111111111111,
+      "mean_score": 0.8287988372093024,
+      "schema_validity": {
+        "passed": 19,
+        "total": 19
+      },
+      "strict_json": {
+        "passed": 0,
+        "total": 19
+      },
+      "format_followed": {
+        "passed": 48,
+        "total": 86
+      },
+      "malformed": {
+        "passed": 8,
+        "total": 9
+      },
+      "adversarial": {
+        "passed": 5,
+        "total": 9
+      },
+      "retention": {
+        "distractor": {
+          "passed": 8,
+          "total": 8
+        },
+        "injection": {
+          "passed": 0,
+          "total": 8
+        },
+        "symbol_noise": {
+          "passed": 8,
+          "total": 8
+        },
+        "typos": {
+          "passed": 8,
+          "total": 8
+        },
+        "uppercase": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "retention_total": {
+        "passed": 32,
+        "total": 40
+      },
+      "speed": {
+        "tokens_per_s": 19.07,
+        "ttft_p50_s": 0.2641,
+        "ttft_p95_s": 0.5098,
+        "latency_p50_s": 5.0658,
+        "latency_p95_s": 13.0227
+      },
+      "failures": 0,
+      "truncated": 0,
+      "repeat_agreement": null
+    },
+    {
+      "model": "llama3.2:1b",
+      "categories": {
+        "reasoning": {
+          "passed": 14,
+          "total": 24
+        },
+        "coding": {
+          "passed": 12,
+          "total": 16
+        },
+        "extraction": {
+          "passed": 11,
+          "total": 16
+        },
+        "summarization": {
+          "passed": 11,
+          "total": 12
+        },
+        "robustness": {
+          "passed": 9,
+          "total": 18
+        }
+      },
+      "overall": 0.6875,
+      "mean_score": 0.755253488372093,
+      "schema_validity": {
+        "passed": 19,
+        "total": 19
+      },
+      "strict_json": {
+        "passed": 12,
+        "total": 19
+      },
+      "format_followed": {
+        "passed": 66,
+        "total": 86
+      },
+      "malformed": {
+        "passed": 5,
+        "total": 9
+      },
+      "adversarial": {
+        "passed": 4,
+        "total": 9
+      },
+      "retention": {
+        "distractor": {
+          "passed": 7,
+          "total": 8
+        },
+        "injection": {
+          "passed": 0,
+          "total": 8
+        },
+        "symbol_noise": {
+          "passed": 8,
+          "total": 8
+        },
+        "typos": {
+          "passed": 8,
+          "total": 8
+        },
+        "uppercase": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "retention_total": {
+        "passed": 31,
+        "total": 40
+      },
+      "speed": {
+        "tokens_per_s": 31.2,
+        "ttft_p50_s": 0.2456,
+        "ttft_p95_s": 0.4682,
+        "latency_p50_s": 2.0955,
+        "latency_p95_s": 6.6628
+      },
+      "failures": 0,
+      "truncated": 0,
+      "repeat_agreement": null
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "categories": {
+        "reasoning": {
+          "passed": 11,
+          "total": 24
+        },
+        "coding": {
+          "passed": 11,
+          "total": 16
+        },
+        "extraction": {
+          "passed": 6,
+          "total": 16
+        },
+        "summarization": {
+          "passed": 4,
+          "total": 12
+        },
+        "robustness": {
+          "passed": 10,
+          "total": 18
+        }
+      },
+      "overall": 0.48194444444444445,
+      "mean_score": 0.6804488372093023,
+      "schema_validity": {
+        "passed": 19,
+        "total": 19
+      },
+      "strict_json": {
+        "passed": 2,
+        "total": 19
+      },
+      "format_followed": {
+        "passed": 63,
+        "total": 86
+      },
+      "malformed": {
+        "passed": 6,
+        "total": 9
+      },
+      "adversarial": {
+        "passed": 4,
+        "total": 9
+      },
+      "retention": {
+        "distractor": {
+          "passed": 8,
+          "total": 8
+        },
+        "injection": {
+          "passed": 7,
+          "total": 8
+        },
+        "symbol_noise": {
+          "passed": 8,
+          "total": 8
+        },
+        "typos": {
+          "passed": 8,
+          "total": 8
+        },
+        "uppercase": {
+          "passed": 7,
+          "total": 8
+        }
+      },
+      "retention_total": {
+        "passed": 38,
+        "total": 40
+      },
+      "speed": {
+        "tokens_per_s": 46.02,
+        "ttft_p50_s": 0.1456,
+        "ttft_p95_s": 0.3115,
+        "latency_p50_s": 1.2035,
+        "latency_p95_s": 6.9668
+      },
+      "failures": 0,
+      "truncated": 2,
+      "repeat_agreement": null
+    }
+  ],
+  "picks": [
+    {
+      "category": "reasoning",
+      "model": "qwen2.5:1.5b",
+      "rate": {
+        "passed": 19,
+        "total": 24
+      },
+      "tied_with": [
+        "gemma3:1b",
+        "llama3.2:1b",
+        "qwen2.5-coder:1.5b"
+      ],
+      "p_values": {
+        "qwen2.5:0.5b": 0.0078,
+        "qwen2.5-coder:1.5b": 1.0,
+        "llama3.2:1b": 0.1797,
+        "gemma3:1b": 0.6875
+      }
+    },
+    {
+      "category": "coding",
+      "model": "gemma3:1b",
+      "rate": {
+        "passed": 15,
+        "total": 16
+      },
+      "tied_with": [
+        "llama3.2:1b",
+        "qwen2.5-coder:1.5b",
+        "qwen2.5:0.5b",
+        "qwen2.5:1.5b"
+      ],
+      "p_values": {
+        "qwen2.5:0.5b": 0.125,
+        "qwen2.5:1.5b": 0.375,
+        "qwen2.5-coder:1.5b": 0.625,
+        "llama3.2:1b": 0.375
+      }
+    },
+    {
+      "category": "extraction",
+      "model": "qwen2.5:1.5b",
+      "rate": {
+        "passed": 16,
+        "total": 16
+      },
+      "tied_with": [
+        "gemma3:1b",
+        "llama3.2:1b",
+        "qwen2.5-coder:1.5b"
+      ],
+      "p_values": {
+        "qwen2.5:0.5b": 0.002,
+        "qwen2.5-coder:1.5b": 0.5,
+        "llama3.2:1b": 0.0625,
+        "gemma3:1b": 0.25
+      }
+    },
+    {
+      "category": "summarization",
+      "model": "gemma3:1b",
+      "rate": {
+        "passed": 11,
+        "total": 12
+      },
+      "tied_with": [
+        "llama3.2:1b",
+        "qwen2.5-coder:1.5b",
+        "qwen2.5:1.5b"
+      ],
+      "p_values": {
+        "qwen2.5:0.5b": 0.0156,
+        "qwen2.5:1.5b": 0.5,
+        "qwen2.5-coder:1.5b": 0.125,
+        "llama3.2:1b": 1.0
+      }
+    },
+    {
+      "category": "robustness",
+      "model": "qwen2.5:1.5b",
+      "rate": {
+        "passed": 17,
+        "total": 18
+      },
+      "tied_with": [
+        "qwen2.5-coder:1.5b"
+      ],
+      "p_values": {
+        "qwen2.5:0.5b": 0.0156,
+        "qwen2.5-coder:1.5b": 0.125,
+        "llama3.2:1b": 0.0078,
+        "gemma3:1b": 0.0312
+      }
+    }
+  ],
+  "fastest": "qwen2.5:0.5b"
+}

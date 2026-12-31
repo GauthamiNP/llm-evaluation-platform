@@ -1,0 +1,26 @@
+description: Plain zero-shot instructions.
+templates:
+  reasoning: |-
+    Solve the problem. Think it through briefly, then finish with one last line in exactly this form:
+    ANSWER: <your answer>
+
+    Problem: {input}
+  coding: |-
+    Write a Python function that solves the task. Reply with one Python code block containing the complete function and nothing else. Use only the standard library.
+
+    Task: {input}
+  extraction: |-
+    Extract the information from the text as one JSON object with exactly these fields:
+    {schema}
+
+    Reply with the JSON object only, no explanation.
+
+    Text:
+    {input}
+  summarization: |-
+    Summarize the text in at most {max_words} words. Keep the key facts, names and numbers. Do not add anything that is not in the text. Reply with the summary only.
+
+    Text:
+    {input}
+  robustness: |-
+    {input}

@@ -1,0 +1,19 @@
+# Default benchmark. Any field can be overridden from the command line.
+models:
+  - qwen2.5:0.5b
+  - qwen2.5:1.5b
+  - qwen2.5-coder:1.5b
+  - llama3.2:1b
+  - gemma3:1b
+dataset_dir: datasets
+prompt_version: v1
+categories: [reasoning, coding, extraction, summarization, robustness]
+perturbations: true        # also re-run tagged reasoning cases with noisy inputs
+repeats: 1                 # >1 also measures how often a model repeats itself exactly
+structured_output: false   # true uses Ollama's schema-constrained decoding for JSON tasks
+timeout_s: 180
+options:
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 512

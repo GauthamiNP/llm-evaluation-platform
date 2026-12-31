@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-evaluation-platform"
+version = "0.1.0"
+description = "Benchmark local LLMs on reasoning, coding, extraction and summarization, with speed, schema validation and robustness scores."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Gauthami N P" }]
+dependencies = ["httpx>=0.27", "pydantic>=2.7", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.40", "altair>=5.3", "pandas>=2.1"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+llm-eval = "llm_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+llm_eval = ["prompts/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["runs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S102", "S307"]
