@@ -2,7 +2,9 @@
 
 Compare local language models on real tasks and find out which one to use for what. The platform runs every model on the same dataset through [Ollama](https://ollama.com), scores each reply with fixed rules, and writes a benchmark report that anyone can reproduce.
 
-![Dashboard overview](docs/dashboard.png)
+**Live dashboard: [llm-evaluation-platform.streamlit.app](https://llm-evaluation-platform.streamlit.app)**
+
+[![Dashboard overview](docs/dashboard.png)](https://llm-evaluation-platform.streamlit.app)
 
 ## What it measures
 
